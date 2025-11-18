@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Projeto Entrega 3</title>
+    <link rel="stylesheet" href="css/estilo.css" />
+  </head>
+  <body>
+    <nav>
+      <button onclick="mostrarTela('home')">Início</button>
+      <button onclick="mostrarTela('cadastro')">Cadastro</button>
+      <button onclick="mostrarTela('lista')">Lista</button>
+    </nav>
+
+    <div id="home" class="conteudo visivel">
+      <h1>Bem-vindo</h1>
+      <p>Esta é a página inicial.</p>
+    </div>
+
+    <div id="cadastro" class="conteudo oculto">
+      <h1>Formulário</h1>
+      <form id="meuFormulario">
+        <label>Nome:</label><br />
+        <input type="text" id="campoNome" />
+        <span id="erroNome" class="mensagem-erro"></span> <br /><br />
+
+        <label>Email:</label><br />
+        <input type="email" id="campoEmail" />
+        <span id="erroEmail" class="mensagem-erro"></span> <br /><br />
+
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+
+    <div id="lista" class="conteudo oculto">
+      <h1>Itens Cadastrados</h1>
+      <ul id="lista-dinamica"></ul>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
